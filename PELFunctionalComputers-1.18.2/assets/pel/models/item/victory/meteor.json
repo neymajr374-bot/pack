@@ -1,0 +1,87 @@
+{
+  "credit": "PEL victory effect - Meteor",
+  "textures": {
+    "magma": "minecraft:block/magma",
+    "rock": "minecraft:block/netherrack",
+    "core": "minecraft:block/glowstone"
+  },
+  "elements": [
+    {
+      "from": [2, 2, 2],
+      "to": [14, 14, 14],
+      "faces": {
+        "north": {"texture": "#magma"},
+        "east": {"texture": "#magma"},
+        "south": {"texture": "#magma"},
+        "west": {"texture": "#magma"},
+        "up": {"texture": "#magma"},
+        "down": {"texture": "#magma"}
+      }
+    },
+    {
+      "from": [0, 5, 5],
+      "to": [5, 11, 11],
+      "faces": {
+        "north": {"texture": "#rock"},
+        "east": {"texture": "#rock"},
+        "south": {"texture": "#rock"},
+        "west": {"texture": "#rock"},
+        "up": {"texture": "#rock"},
+        "down": {"texture": "#rock"}
+      }
+    },
+    {
+      "from": [11, 3, 3],
+      "to": [16, 9, 9],
+      "faces": {
+        "north": {"texture": "#rock"},
+        "east": {"texture": "#rock"},
+        "south": {"texture": "#rock"},
+        "west": {"texture": "#rock"},
+        "up": {"texture": "#rock"},
+        "down": {"texture": "#rock"}
+      }
+    },
+    {
+      "from": [5, 11, 0],
+      "to": [11, 16, 5],
+      "faces": {
+        "north": {"texture": "#rock"},
+        "east": {"texture": "#rock"},
+        "south": {"texture": "#rock"},
+        "west": {"texture": "#rock"},
+        "up": {"texture": "#rock"},
+        "down": {"texture": "#rock"}
+      }
+    },
+    {
+      "from": [6, 6, 6],
+      "to": [10, 10, 10],
+      "faces": {
+        "north": {"texture": "#core"},
+        "east": {"texture": "#core"},
+        "south": {"texture": "#core"},
+        "west": {"texture": "#core"},
+        "up": {"texture": "#core"},
+        "down": {"texture": "#core"}
+      }
+    }
+  ],
+  "display": {
+    "head": {
+      "rotation": [20, 0, -20],
+      "translation": [0, -2, 0],
+      "scale": [4.2, 4.2, 4.2]
+    },
+    "gui": {
+      "rotation": [30, 225, 0],
+      "translation": [0, 0, 0],
+      "scale": [0.75, 0.75, 0.75]
+    },
+    "fixed": {
+      "rotation": [0, 180, 0],
+      "translation": [0, 0, 0],
+      "scale": [1.0, 1.0, 1.0]
+    }
+  }
+}

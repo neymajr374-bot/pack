@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/ender_eye"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 19001
+      },
+      "model": "pel:item/victory/ufo"
+    }
+  ]
+}

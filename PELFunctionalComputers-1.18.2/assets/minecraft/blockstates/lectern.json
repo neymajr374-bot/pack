@@ -1,0 +1,12 @@
+{
+    "variants": {
+        "has_book=false,powered=false,facing=north": { "model": "block/lectern" },
+        "has_book=false,powered=false,facing=south": { "model": "block/lectern", "y": 180 },
+        "has_book=false,powered=false,facing=west":  { "model": "block/lectern", "y": 270 },
+        "has_book=false,powered=false,facing=east":  { "model": "block/lectern", "y": 90 },
+        "has_book=true,powered=false,facing=north": { "model": "block/lectern_on" },
+        "has_book=true,powered=false,facing=south": { "model": "block/lectern_on", "y": 180 },
+        "has_book=true,powered=false,facing=west":  { "model": "block/lectern_on", "y": 270 },
+        "has_book=true,powered=false,facing=east":  { "model": "block/lectern_on", "y": 90 }
+    }
+}

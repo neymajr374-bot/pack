@@ -1,0 +1,34 @@
+{
+  "authentic_event": {
+    "sounds": [
+      {
+        "name": "pel:authentic/chegou",
+        "stream": false
+      }
+    ]
+  },
+  "victory.ovni": {
+    "sounds": [
+      {
+        "name": "pel:victory/ovni",
+        "stream": false
+      }
+    ]
+  },
+  "victory.portal_fuga": {
+    "sounds": [
+      {
+        "name": "pel:victory/portal_fuga",
+        "stream": false
+      }
+    ]
+  },
+  "victory.meteoro": {
+    "sounds": [
+      {
+        "name": "pel:victory/meteoro",
+        "stream": false
+      }
+    ]
+  }
+}
